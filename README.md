@@ -1,4 +1,4 @@
-# Tên thư mục: Bài thực hành 3 - Nhóm 04
+# Tên thư mục: Bài thực hành 3 - Nhóm 04.
 # Mục tiêu: 
 Sử dụng phần mềm bản tính Microsoft Excel 2013 bao gồm các thao tác cơ bản 
 Sử dụng các hàm trong excel để thực hiện tính toán trong Công thức thực hiện trích lập dữ liệu theo điều kiện và thống kê dữ liệu dựa trên các hàm cơ sở dữ liệu 
