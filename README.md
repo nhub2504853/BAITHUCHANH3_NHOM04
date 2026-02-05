@@ -1,4 +1,3 @@
-## 1. Thông tin chung
 # Tên thư mục: Bài thực hành 3 - Nhóm 04
 # Mục tiêu: 
 Sử dụng phần mềm bản tính Microsoft Excel 2013 bao gồm các thao tác cơ bản 
